@@ -1,4 +1,7 @@
 import React, { useState } from 'react';
+import '../styles/tokens.css';
+import '../styles/global.css';
+import '../styles/sections.css';
 import HeroSection from '../components/HeroSection';
 import PartnershipSection from '../components/PartnershipSection';
 import ProductsSection from '../components/ProductsSection';

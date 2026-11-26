@@ -8,21 +8,24 @@ function ProductVisual({ productId }) {
     return (
       <div className="mini-ui" aria-hidden="true">
         <div className="mini-ui__head">
-          <span>AI Voice Agent Flow</span>
-          <span className="mini-ui__badge">Inbound &amp; Outbound</span>
+          <span className="mini-ui__state">
+            <span className="signal-dot signal-dot--live" />
+            AI → human handoff
+          </span>
+          <span className="illustrative-badge">Illustrative</span>
         </div>
         <div className="mini-ui__rows">
           <div className="mini-ui__row mini-ui__row--active">
             <span>Incoming inquiry answered</span>
-            <span className="mini-ui__tag">ACTIVE</span>
+            <span className="mini-ui__tag">Live</span>
           </div>
           <div className="mini-ui__row">
-            <span>Lead qualification questions</span>
-            <span className="mini-ui__tag">VERIFIED</span>
+            <span>Intent &amp; need confirmed</span>
+            <span className="mini-ui__tag">Briefed</span>
           </div>
           <div className="mini-ui__row">
-            <span>Consultation slot requested</span>
-            <span className="mini-ui__tag">BOOKED</span>
+            <span>Next step: consultation</span>
+            <span className="mini-ui__tag">Booked</span>
           </div>
         </div>
       </div>
@@ -33,21 +36,24 @@ function ProductVisual({ productId }) {
     return (
       <div className="mini-ui" aria-hidden="true">
         <div className="mini-ui__head">
-          <span>Speed To Lead Trigger</span>
-          <span className="mini-ui__badge">Auto-Call</span>
+          <span className="mini-ui__state">
+            <span className="signal-dot signal-dot--live" />
+            New inquiry
+          </span>
+          <span className="illustrative-badge">Illustrative</span>
         </div>
         <div className="mini-ui__rows">
           <div className="mini-ui__row">
             <span>Website form submitted</span>
-            <span className="mini-ui__tag">EVENT</span>
+            <span className="mini-ui__tag">Captured</span>
           </div>
           <div className="mini-ui__row mini-ui__row--active">
-            <span>Automated call triggered</span>
-            <span className="mini-ui__tag">DIALING</span>
+            <span>Speed to Lead call initiated</span>
+            <span className="mini-ui__tag">Calling</span>
           </div>
           <div className="mini-ui__row">
             <span>Connected to available advisor</span>
-            <span className="mini-ui__tag">ROUTED</span>
+            <span className="mini-ui__tag">Connected</span>
           </div>
         </div>
       </div>
@@ -57,21 +63,24 @@ function ProductVisual({ productId }) {
   return (
     <div className="mini-ui" aria-hidden="true">
       <div className="mini-ui__head">
-        <span>Smart Dialer Queue</span>
-        <span className="mini-ui__badge">Outbound</span>
+        <span className="mini-ui__state">
+          <span className="signal-dot" />
+          CRM updated
+        </span>
+        <span className="illustrative-badge">Illustrative</span>
       </div>
       <div className="mini-ui__rows">
         <div className="mini-ui__row mini-ui__row--active">
-          <span>Priority Callback List</span>
-          <span className="mini-ui__tag">IN QUEUE</span>
+          <span>Priority callback queue</span>
+          <span className="mini-ui__tag">Ready</span>
         </div>
         <div className="mini-ui__row">
-          <span>Follow-Up Campaign Sequence</span>
-          <span className="mini-ui__tag">ORGANIZED</span>
+          <span>Follow-up call sequence</span>
+          <span className="mini-ui__tag">Organized</span>
         </div>
         <div className="mini-ui__row">
-          <span>Call Disposition &amp; Notes</span>
-          <span className="mini-ui__tag">TRACKED</span>
+          <span>Outcome &amp; notes saved</span>
+          <span className="mini-ui__tag">Synced</span>
         </div>
       </div>
     </div>
@@ -92,15 +101,15 @@ export default function ProductsSection({ onSelectProduct }) {
         <div className={`section-header section-header--center reveal ${isVisible ? 'is-visible' : ''}`}>
           <div className="eyebrow">
             <span className="eyebrow-dot" aria-hidden="true" />
-            Brightcall.ai Platform
+            Brightcall platform
           </div>
           <h2 id="products-heading" className="section-title">
-            Core Voice Automation Products
+            Core voice automation{' '}
+            <span className="section-title-accent">products.</span>
           </h2>
           <p className="section-subtitle">
-            Three purpose-built communication capabilities designed to help your team
-            respond faster, automate repetitive calls, and manage outbound activity with
-            precision.
+            Three focused capabilities that help your team answer promptly, connect while
+            intent is warm, and keep outbound calling organized.
           </p>
         </div>
 
@@ -133,7 +142,7 @@ export default function ProductsSection({ onSelectProduct }) {
                   className="product-card__action"
                   onClick={() => onSelectProduct(product)}
                 >
-                  Learn More
+                  Learn more
                   <ArrowRightIcon size={15} />
                 </button>
               </div>

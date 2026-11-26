@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
  * Lightweight IntersectionObserver hook for subtle entrance animations.
  * Respects prefers-reduced-motion automatically via CSS and triggers once.
  */
-export function useReveal(options = { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }) {
+export function useReveal(options = { threshold: 0.04, rootMargin: '0px 0px -20px 0px' }) {
   const ref = useRef(null);
   const [isVisible, setIsVisible] = useState(false);
 

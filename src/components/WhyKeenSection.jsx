@@ -34,12 +34,12 @@ export default function WhyKeenSection() {
             Why KEEN Enterprises
           </div>
           <h2 id="why-keen-heading" className="section-title">
-            Your Technology &amp; Implementation Partner
+            Your technology &amp;{' '}
+            <span className="section-title-accent">implementation partner.</span>
           </h2>
           <p className="section-subtitle">
-            Choosing the right communication platform is only half the journey. KEEN
-            Enterprises ensures Brightcall.ai is configured, integrated, and supported to
-            match how your business actually operates.
+            Selecting the right voice platform is only step one. KEEN Enterprises ensures
+            Brightcall is configured, connected, and supported around how your team works.
           </p>
         </div>
 

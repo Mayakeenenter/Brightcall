@@ -23,22 +23,21 @@ export default function PartnershipSection() {
         <div className={`partnership-copy reveal-left ${isVisible ? 'is-visible' : ''}`}>
           <div className="eyebrow">
             <span className="eyebrow-dot" aria-hidden="true" />
-            Strategic Partnership
+            Strategic partnership
           </div>
           <h2 id="partnership-heading" className="section-title">
-            Bringing Intelligent Communication to Modern Businesses
+            Bringing intelligent communication{' '}
+            <span className="section-title-accent">to modern businesses.</span>
           </h2>
           <p>
-            Modern sales and customer service teams rely on two critical pillars:
-            structured customer data inside their CRM and timely, reliable voice
-            communication. When those systems operate in silos, inquiries wait too long
-            and follow-ups lose context.
+            Sales and support teams rely on two essentials: structured customer data in
+            their CRM and timely, human-first voice communication. When those systems sit
+            apart, new inquiries cool down and follow-ups lose context.
           </p>
           <p>
-            Through our partnership with <strong>Brightcall.ai</strong>, KEEN Enterprises
-            combines its CRM implementation, Bitrix24 expertise, business process
-            automation, and custom integration capabilities with Brightcall.ai’s
-            AI-powered voice communication platform.
+            Through our partnership with <strong>Brightcall</strong>, KEEN Enterprises
+            combines CRM implementation, Bitrix24 expertise, workflow automation, and
+            custom integration engineering with Brightcall’s AI voice platform.
           </p>
 
           <ul className="partnership-highlights">
@@ -48,7 +47,7 @@ export default function PartnershipSection() {
               </span>
               <span>
                 Connect customer inquiries directly to automated calling workflows without
-                manual dialing bottlenecks.
+                manual dialing delays.
               </span>
             </li>
             <li>
@@ -56,8 +55,8 @@ export default function PartnershipSection() {
                 <CheckIcon size={12} />
               </span>
               <span>
-                Align sales teams, CRM pipelines, and AI voice interactions inside one
-                coherent business process.
+                Keep sales teams, CRM records, and AI voice interactions aligned in one
+                clear workflow.
               </span>
             </li>
             <li>
@@ -74,7 +73,7 @@ export default function PartnershipSection() {
 
         <div
           className={`architecture-card reveal-right reveal-delay-1 ${isVisible ? 'is-visible' : ''}`}
-          aria-label="KEEN Enterprises and Brightcall.ai Combined Architecture"
+          aria-label="KEEN Enterprises and Brightcall Connected Stack"
         >
           <div className="architecture-card__brandbar">
             <img
@@ -85,20 +84,20 @@ export default function PartnershipSection() {
             />
             <span
               style={{
-                fontSize: '12px',
-                fontWeight: 700,
-                color: '#5b6b82',
+                fontSize: '11.5px',
+                fontWeight: 600,
+                color: 'var(--text-muted)',
                 letterSpacing: '0.06em',
                 textTransform: 'uppercase',
               }}
             >
-              Connected Stack
+              Connected stack
             </span>
             <img
               src={ASSET_PATHS.brightcallBlueSvg}
               alt="Brightcall.ai"
               height="24"
-              style={{ height: '24px', width: 'auto' }}
+              style={{ height: '24px', minWidth: '108px', width: 'auto' }}
             />
           </div>
 
@@ -107,7 +106,7 @@ export default function PartnershipSection() {
               <DatabaseIcon size={18} />
             </div>
             <div>
-              <h3 className="architecture-layer__title">Customer Data &amp; CRM Pipelines</h3>
+              <h3 className="architecture-layer__title">Customer data &amp; CRM pipelines</h3>
               <p className="architecture-layer__desc">
                 Lead capture forms, Bitrix24 and enterprise CRM records, sales stages, and
                 team ownership designed by KEEN Enterprises.
@@ -124,10 +123,10 @@ export default function PartnershipSection() {
               <CpuIcon size={18} />
             </div>
             <div>
-              <h3 className="architecture-layer__title">Integration &amp; Automation Layer</h3>
+              <h3 className="architecture-layer__title">Integration &amp; automation layer</h3>
               <p className="architecture-layer__desc">
-                Configured platform connectors, webhooks, and REST API triggers passing
-                lead context securely between systems.
+                Configured CRM connectors, webhooks, and REST API triggers passing lead
+                context cleanly between systems.
               </p>
             </div>
           </div>
@@ -141,10 +140,10 @@ export default function PartnershipSection() {
               <PhoneCallIcon size={18} />
             </div>
             <div>
-              <h3 className="architecture-layer__title">Brightcall.ai Voice Communication</h3>
+              <h3 className="architecture-layer__title">Brightcall voice communication</h3>
               <p className="architecture-layer__desc">
-                AI Voice Agents, Speed To Lead triggers, and Smart Dialer workflows
-                engaging customers and feeding outcomes back into operations.
+                AI Voice Agents, Speed to Lead, and Smart Dialer workflows engaging
+                customers and keeping outcomes visible in your CRM.
               </p>
             </div>
           </div>

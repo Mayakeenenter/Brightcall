@@ -8,7 +8,7 @@ export default function ConsultationModal({ isOpen, initialTopic, onClose }) {
     company: '',
     email: '',
     phone: '',
-    solution: initialTopic || 'AI Voice Agents & Speed To Lead',
+    solution: initialTopic || 'AI Voice Agents & Speed to Lead™',
     crm: 'Bitrix24',
     notes: '',
   });
@@ -42,7 +42,7 @@ export default function ConsultationModal({ isOpen, initialTopic, onClose }) {
   };
 
   const mailtoSubject = encodeURIComponent(
-    `Brightcall.ai Consultation Request — ${formState.company || formState.fullName}`
+    `Brightcall Consultation Request — ${formState.company || formState.fullName}`
   );
   const mailtoBody = encodeURIComponent(
     `Name: ${formState.fullName}\nCompany: ${formState.company}\nEmail: ${formState.email}\nPhone: ${formState.phone}\nPrimary Interest: ${formState.solution}\nCurrent CRM: ${formState.crm}\nNotes: ${formState.notes}`
@@ -64,13 +64,13 @@ export default function ConsultationModal({ isOpen, initialTopic, onClose }) {
       <div className="modal-card">
         <div className="modal-header">
           <div>
-            <div className="product-card__kicker">KEEN Enterprises × Brightcall.ai</div>
+            <div className="product-card__kicker">KEEN Enterprises × Brightcall</div>
             <h3 id="consult-modal-title" className="modal-title">
-              Book a Free Consultation
+              Book a free consultation
             </h3>
             <p className="modal-subtitle">
-              Tell us about your lead workflow and CRM setup. Our implementation team in
-              Dubai will coordinate a tailored Brightcall.ai walkthrough.
+              Share your lead workflow and CRM setup. Our implementation team in Dubai
+              will prepare a tailored Brightcall walkthrough.
             </p>
           </div>
           <button
@@ -170,7 +170,7 @@ export default function ConsultationModal({ isOpen, initialTopic, onClose }) {
 
             <div className="form-row">
               <div className="form-field">
-                <label htmlFor="consult-solution">Brightcall.ai Focus</label>
+                <label htmlFor="consult-solution">Brightcall focus</label>
                 <select
                   id="consult-solution"
                   name="solution"
@@ -178,12 +178,12 @@ export default function ConsultationModal({ isOpen, initialTopic, onClose }) {
                   onChange={handleChange}
                 >
                   <option value="AI Voice Agents">AI Voice Agents</option>
-                  <option value="Speed To Lead">Speed To Lead</option>
+                  <option value="Speed to Lead™">Speed to Lead™</option>
                   <option value="Smart Dialer">Smart Dialer</option>
-                  <option value="AI Voice Agents & Speed To Lead">
-                    Full Platform Walkthrough
+                  <option value="AI Voice Agents & Speed to Lead™">
+                    Full platform walkthrough
                   </option>
-                  <option value="CRM & API Integration">CRM &amp; API Integration</option>
+                  <option value="CRM & API Integration">CRM &amp; API integration</option>
                 </select>
               </div>
               <div className="form-field">

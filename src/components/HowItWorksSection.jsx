@@ -30,14 +30,15 @@ export default function HowItWorksSection() {
         <div className={`section-header section-header--center reveal ${isVisible ? 'is-visible' : ''}`}>
           <div className="eyebrow">
             <span className="eyebrow-dot" aria-hidden="true" />
-            End-to-End Flow
+            End-to-end flow
           </div>
           <h2 id="how-it-works-heading" className="section-title">
-            How Brightcall.ai Fits Into Your Lead Workflow
+            One conversation,{' '}
+            <span className="section-title-accent">four clear steps.</span>
           </h2>
           <p className="section-subtitle">
-            From initial customer inquiry to structured CRM follow-up, each stage connects
-            cleanly to eliminate response delays and keep sales teams focused.
+            From initial inquiry to CRM follow-up, each stage hands context cleanly to the
+            next—reducing wait times and manual effort.
           </p>
         </div>
 
@@ -51,41 +52,51 @@ export default function HowItWorksSection() {
             return (
               <div
                 key={item.id}
-                className={`workflow-step reveal-left reveal-delay-${index + 1} ${isVisible ? 'is-visible' : ''}`}
+                className={`workflow-step ${item.highlight ? 'workflow-step--highlight' : ''} reveal-left reveal-delay-${index + 1} ${isVisible ? 'is-visible' : ''}`}
               >
                 <div className="workflow-step__top">
                   <div className="workflow-step__icon">
                     <IconComponent size={20} />
                   </div>
-                  <span className="workflow-step__num">STEP {item.step}</span>
+                  <span className="workflow-step__num">{item.step}</span>
                 </div>
                 <h3 className="workflow-step__title">{item.title}</h3>
                 <p className="workflow-step__desc">{item.description}</p>
+                <div className="workflow-step__state">
+                  <span
+                    className={`signal-dot ${item.highlight ? 'signal-dot--live' : ''}`}
+                    aria-hidden="true"
+                  />
+                  <span>{item.state}</span>
+                </div>
               </div>
             );
           })}
         </div>
 
-        {/* Technical Reference Strip based on Official Brightcall.ai API Documentation */}
+        {/* Technical Reference Strip based on Official Brightcall API Documentation */}
         <div
           ref={apiRef}
           className={`api-reference-box reveal-right ${apiVisible ? 'is-visible' : ''}`}
         >
           <div>
-            <div className="api-reference-box__eyebrow">Technical Architecture Reference</div>
+            <div className="api-reference-box__eyebrow">Technical API reference</div>
             <h3 className="api-reference-box__title">
-              Trigger Automated Calls Directly From Your Systems
+              Trigger automated calls directly from your systems
             </h3>
             <p className="api-reference-box__text">
-              In addition to supported platform integrations, Brightcall.ai provides a
-              REST API endpoint that enables websites, portals, and backend CRM workflows
-              to initiate calling workflows programmatically. KEEN Enterprises handles
-              secure server-side architecture and credential management during
-              implementation.
+              Alongside CRM connectors, Brightcall provides a REST API endpoint so
+              websites, portals, and backend workflows can initiate calling sequences
+              programmatically. KEEN Enterprises configures server-side calls and
+              credential security during implementation.
             </p>
           </div>
 
-          <div className="code-panel" role="region" aria-label="Brightcall API Request Structure Reference">
+          <div
+            className="code-panel"
+            role="region"
+            aria-label="Brightcall API Request Structure Reference"
+          >
             <div>
               <span className="code-panel__method">POST</span>{' '}
               https://app.brightcall.ai/rest/v1/ext/add_call_api/

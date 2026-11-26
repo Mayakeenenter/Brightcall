@@ -15,10 +15,9 @@ export default function FinalCtaSection({ onOpenConsultation }) {
     >
       <div className="container">
         <div className={`final-cta-card reveal-right ${isVisible ? 'is-visible' : ''}`}>
-          <div className="final-cta-card__pattern" aria-hidden="true" />
-
           <div className="final-cta-card__inner">
-            <div className="final-cta-logos" aria-label="KEEN Enterprises and Brightcall.ai">
+            {/* Approved White Brightcall Logo on Dark Deep Pearl Surface (Spread 13) */}
+            <div className="final-cta-logos" aria-label="KEEN Enterprises and Brightcall">
               <img
                 src={ASSET_PATHS.keenLogo}
                 alt="KEEN Enterprises"
@@ -30,18 +29,18 @@ export default function FinalCtaSection({ onOpenConsultation }) {
               <img
                 src={ASSET_PATHS.brightcallWhiteSvg}
                 alt="Brightcall.ai"
+                className="final-cta-logos__brightcall"
                 width="118"
                 height="26"
               />
             </div>
 
             <h2 id="final-cta-heading" className="final-cta__title">
-              Ready to Make Every Call Count?
+              Ready to make every call count?
             </h2>
             <p className="final-cta__desc">
-              Discover how Brightcall.ai and KEEN Enterprises can help your business
-              connect faster, automate communication, and create better customer
-              experiences.
+              Discover how Brightcall and KEEN Enterprises can help your business connect
+              faster, automate communication, and create better customer experiences.
             </p>
 
             <div className="final-cta__actions">
@@ -51,7 +50,7 @@ export default function FinalCtaSection({ onOpenConsultation }) {
                 rel="noopener noreferrer"
                 className="btn btn--white btn--lg"
               >
-                Talk to Our Experts
+                Talk to our experts
                 <ArrowRightIcon size={17} />
               </a>
               <button
@@ -59,7 +58,7 @@ export default function FinalCtaSection({ onOpenConsultation }) {
                 className="btn btn--outline-dark btn--lg"
                 onClick={onOpenConsultation}
               >
-                Request a Demo Here
+                Request a demo
               </button>
             </div>
           </div>

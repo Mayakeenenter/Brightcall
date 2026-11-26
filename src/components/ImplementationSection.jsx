@@ -37,16 +37,16 @@ export default function ImplementationSection() {
         <div className={`section-header reveal ${isVisible ? 'is-visible' : ''}`}>
           <div className="eyebrow">
             <span className="eyebrow-dot" aria-hidden="true" />
-            KEEN Implementation Services
+            KEEN implementation services
           </div>
           <h2 id="implementation-heading" className="section-title">
-            Integration &amp; Implementation Built Around Your Digital Infrastructure
+            Integration &amp; implementation{' '}
+            <span className="section-title-accent">built around your CRM.</span>
           </h2>
           <p className="section-subtitle">
-            Adopting AI voice automation delivers the greatest operational impact when it
-            connects cleanly to your CRM, lead channels, and sales workflows. KEEN
-            Enterprises guides the architecture, configuration, and integration from start
-            to finish.
+            Voice automation delivers its strongest results when connected cleanly to your
+            CRM, lead channels, and daily team workflows. KEEN Enterprises handles the
+            architecture, configuration, and verification end to end.
           </p>
         </div>
 
@@ -77,26 +77,24 @@ export default function ImplementationSection() {
         >
           <div>
             <h3 className="ecosystem-panel__title">
-              Bitrix24 Gold Partner &amp; Multi-CRM Integration Expertise
+              Bitrix24 Gold Partner &amp; multi-CRM integration expertise
             </h3>
             <p className="ecosystem-panel__desc">
-              KEEN Enterprises brings deep experience implementing <strong>Bitrix24</strong>,
-              enterprise CRMs, and automated business processes. We help organizations connect
-              Brightcall.ai with supported CRM and automation platforms—or architect custom
-              API-based integrations tailored to your Bitrix24 pipelines and internal portals.
+              KEEN Enterprises specializes in <strong>Bitrix24</strong>, enterprise CRMs,
+              and business workflow automation. We connect Brightcall with supported CRM
+              and automation platforms—or build tailored REST API and webhook integrations
+              matched to your pipelines and portals.
             </p>
             <p className="ecosystem-panel__note">
-              Integration scope is scoped and verified during technical discovery. For systems
-              requiring custom triggers or field synchronization, KEEN builds and tests
-              API-based and webhook workflows tailored to your environment rather than
-              relying on unverified turnkey assumptions.
+              Every integration is scoped and verified against your specific CRM plan and
+              portal setup during technical discovery before go-live.
             </p>
           </div>
 
           <div className="integration-tags-wrap">
             <div>
               <div className="integration-group__label">
-                Brightcall.ai Integration Ecosystem
+                Brightcall integration ecosystem
               </div>
               <div className="integration-pills">
                 {BRIGHTCALL_VERIFIED_ECOSYSTEM.crmsAndTools.map((tool) => (
@@ -109,7 +107,7 @@ export default function ImplementationSection() {
 
             <div>
               <div className="integration-group__label">
-                KEEN Enterprises Implementation Focus
+                KEEN Enterprises implementation focus
               </div>
               <div className="integration-pills">
                 {BRIGHTCALL_VERIFIED_ECOSYSTEM.keenSpecialties.map((item) => (

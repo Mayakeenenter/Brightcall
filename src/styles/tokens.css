@@ -1,70 +1,100 @@
 /* ==========================================================================
-   KEEN Enterprises × Brightcall.ai — Official Design System Tokens
-   Harmonizes KEEN Enterprises (keenenter.com) with Brightcall.ai Brand Assets
+   KEEN Enterprises × Brightcall — Brand System 2027 (Version 2.0) Tokens
+   Palette: Signal Blue #0074FF · Cyan #00B2FF · Ink #101B30 · Navy #071B3D
+            Canvas #FFFFFF · Soft #F6F9FD · Line #DCE7F4 · Lemon #F9FF99
    ========================================================================== */
 
 :root {
-  /* Brightcall.ai Official Brand Palette */
-  --bc-signal-blue: #0074ff;
-  --bc-link-blue: #0365d9;
-  --bc-cyan: #00b2ff;
-  --bc-ink: #101b30;
-  --bc-navy: #071b3d;
-  --bc-white: #ffffff;
-  --bc-soft: #f6f9fd;
-  --bc-line: #dce7f4;
-  --bc-lemon: #f9ff99;
+  /* Brightcall Primitives (Spreads 17 & 25) */
+  --raw-blue: #0074ff;
+  --raw-blue-text: #0365d9; /* WCAG AA 5.43:1 on white */
+  --raw-cyan: #00b2ff;      /* Energy in graphics & gradients */
+  --raw-ink: #101b30;       /* 17.19:1 AAA on white */
+  --raw-navy: #071b3d;      /* Deep architectural surfaces */
+  --raw-muted: #667185;     /* 4.92:1 AA on white */
+  --raw-white: #ffffff;
+  --raw-soft: #f6f9fd;
+  --raw-ice: #ebf4ff;
+  --raw-line: #dce7f4;
+  --raw-lemon: #f9ff99;     /* Rare highlight <= 5% of layout */
+  --raw-lemon-soft: #fcffdb;
+  --raw-green: #0f9d58;
 
-  /* KEEN Enterprises Website Tokens (keenenter.com) */
+  /* Semantic Aliases */
+  --bc-signal-blue: var(--raw-blue);
+  --bc-link-blue: var(--raw-blue-text);
+  --bc-cyan: var(--raw-cyan);
+  --bc-ink: var(--raw-ink);
+  --bc-navy: var(--raw-navy);
+  --bc-white: var(--raw-white);
+  --bc-soft: var(--raw-soft);
+  --bc-line: var(--raw-line);
+  --bc-lemon: var(--raw-lemon);
+
   --keen-primary: #2563eb;
-  --keen-dark: #0b1120;
   --keen-charcoal: #18181b;
-  --keen-muted-text: #475569;
-  --keen-subtle-text: #64748b;
-  --keen-border: #e2e8f0;
 
-  /* Semantic Surface & Text Tokens */
-  --bg-canvas: var(--bc-white);
-  --bg-soft: var(--bc-soft);
-  --bg-dark: var(--bc-navy);
-  --bg-dark-elevated: #0d254d;
+  --bg-canvas: var(--raw-white);
+  --bg-soft: var(--raw-soft);
+  --bg-dark: var(--raw-navy);
 
-  --text-primary: var(--bc-ink);
+  /* Brand-Palette Gradient Surfaces (Spreads 17, 18, 22) */
+  --surface-pearl-light:
+    radial-gradient(58% 68% at 92% 8%, rgba(0, 178, 255, 0.22) 0%, rgba(0, 116, 255, 0.09) 34%, transparent 70%),
+    radial-gradient(48% 58% at 6% 92%, rgba(249, 255, 153, 0.42) 0%, rgba(249, 255, 153, 0.12) 40%, transparent 72%),
+    linear-gradient(155deg, #ffffff 0%, #f6f9fd 52%, #edf5ff 100%);
+
+  --surface-section-soft:
+    radial-gradient(46% 60% at 100% 0%, rgba(0, 178, 255, 0.08) 0%, transparent 65%),
+    linear-gradient(180deg, #f6f9fd 0%, #eff5fe 100%);
+
+  --surface-canvas-gradient:
+    radial-gradient(70% 60% at 100% 0%, rgba(0, 178, 255, 0.16) 0%, rgba(0, 116, 255, 0.05) 45%, transparent 72%),
+    radial-gradient(55% 50% at 0% 100%, rgba(249, 255, 153, 0.32) 0%, transparent 68%),
+    linear-gradient(160deg, #ffffff 0%, #f8fbff 55%, #eef5ff 100%);
+
+  --surface-pearl-panel:
+    linear-gradient(135deg, #ebf4ff 0%, #f6f9fd 56%, #fcffdb 100%);
+
+  --surface-deep-pearl:
+    radial-gradient(90% 120% at 92% 8%, #00b2ff 0%, #0074ff 32%, #003e9e 62%, #071b3d 92%, #05132b 100%);
+
+  --text-primary: var(--raw-ink);
   --text-secondary: #3b4b66;
-  --text-muted: #5b6b82;
+  --text-muted: var(--raw-muted);
   --text-on-dark: #f8fbff;
-  --text-on-dark-muted: #b8cae2;
+  --text-on-dark-muted: #d1e3f8;
 
-  --border-subtle: var(--bc-line);
-  --border-dark: rgba(255, 255, 255, 0.12);
+  --border-subtle: var(--raw-line);
+  --border-dark: rgba(255, 255, 255, 0.16);
 
-  /* Typography (Geist — Official font for both KEEN & Brightcall.ai) */
+  /* Typography — Geist Only, 4 Weights (400/500/600/700) */
   --font-sans: 'Geist', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
   --font-mono: 'Geist Mono', 'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace;
 
-  /* Layout & Spacing */
+  /* 8-Based Spacing & Layout Scale */
   --container-max: 1240px;
-  --header-height: 68px;
   --section-py: 96px;
-  --section-py-mobile: 64px;
+  --section-py-tablet: 76px;
+  --section-py-mobile: 56px;
 
-  /* Radii */
+  /* Radius Scale (8 · 16 · 24 · 32 · full) */
   --radius-sm: 8px;
-  --radius-md: 14px;
-  --radius-lg: 20px;
-  --radius-xl: 28px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
   --radius-pill: 9999px;
 
-  /* Shadows — Restrained, high-clarity SaaS elevation */
-  --shadow-xs: 0 1px 2px rgba(16, 27, 48, 0.04);
-  --shadow-sm: 0 4px 16px rgba(16, 27, 48, 0.05);
-  --shadow-md: 0 12px 32px rgba(16, 27, 48, 0.08);
-  --shadow-lg: 0 24px 56px rgba(7, 27, 61, 0.14);
-  --shadow-blue: 0 10px 26px rgba(0, 116, 255, 0.24);
+  /* Elevated Shadows */
+  --shadow-xs: 0 2px 6px rgba(16, 27, 48, 0.04);
+  --shadow-sm: 0 8px 24px rgba(16, 27, 48, 0.06);
+  --shadow-md: 0 18px 40px rgba(16, 27, 48, 0.09);
+  --shadow-lg: 0 28px 64px rgba(7, 27, 61, 0.14);
+  --shadow-blue: 0 10px 26px rgba(0, 116, 255, 0.26);
 
   /* Motion */
-  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
   --transition-fast: 180ms var(--ease-out);
   --transition-base: 280ms var(--ease-out);
-  --transition-slow: 560ms var(--ease-out);
+  --transition-slow: 600ms var(--ease-out);
 }

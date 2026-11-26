@@ -37,15 +37,15 @@ export default function UseCasesSection({ onOpenConsultation }) {
         <div className={`section-header reveal ${isVisible ? 'is-visible' : ''}`}>
           <div className="eyebrow">
             <span className="eyebrow-dot" aria-hidden="true" />
-            Business Use Cases
+            Business use cases
           </div>
           <h2 id="use-cases-heading" className="section-title">
-            Practical Voice Automation Across Key Industries
+            Practical voice automation{' '}
+            <span className="section-title-accent">across key industries.</span>
           </h2>
           <p className="section-subtitle">
-            Explore how organizations across real estate, sales, support, financial
-            services, and education apply Brightcall.ai workflows to respond faster and
-            streamline customer conversations.
+            See how teams in real estate, sales, support, financial services, and
+            education use Brightcall to connect faster and keep every follow-up clear.
           </p>
         </div>
 
@@ -102,15 +102,21 @@ export default function UseCasesSection({ onOpenConsultation }) {
               className="btn btn--secondary"
               onClick={onOpenConsultation}
             >
-              Discuss a {current.label} Workflow
+              Discuss a {current.label.toLowerCase()} workflow
               <ArrowRightIcon size={15} />
             </button>
           </div>
 
-          <div className="usecase-mockup" aria-label={`${current.label} Workflow Example`}>
+          <div
+            className="usecase-mockup"
+            aria-label={`Illustrative ${current.label} Workflow`}
+          >
             <div className="usecase-mockup__header">
               <span className="usecase-mockup__title">{current.mockup.title}</span>
-              <span className="usecase-mockup__channel">{current.mockup.channel}</span>
+              <div className="usecase-mockup__meta">
+                <span className="usecase-mockup__channel">{current.mockup.channel}</span>
+                <span className="illustrative-badge">Illustrative</span>
+              </div>
             </div>
 
             <div className="usecase-timeline" key={current.id}>
