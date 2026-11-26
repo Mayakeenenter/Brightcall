@@ -1,0 +1,70 @@
+/* ==========================================================================
+   KEEN Enterprises × Brightcall.ai — Official Design System Tokens
+   Harmonizes KEEN Enterprises (keenenter.com) with Brightcall.ai Brand Assets
+   ========================================================================== */
+
+:root {
+  /* Brightcall.ai Official Brand Palette */
+  --bc-signal-blue: #0074ff;
+  --bc-link-blue: #0365d9;
+  --bc-cyan: #00b2ff;
+  --bc-ink: #101b30;
+  --bc-navy: #071b3d;
+  --bc-white: #ffffff;
+  --bc-soft: #f6f9fd;
+  --bc-line: #dce7f4;
+  --bc-lemon: #f9ff99;
+
+  /* KEEN Enterprises Website Tokens (keenenter.com) */
+  --keen-primary: #2563eb;
+  --keen-dark: #0b1120;
+  --keen-charcoal: #18181b;
+  --keen-muted-text: #475569;
+  --keen-subtle-text: #64748b;
+  --keen-border: #e2e8f0;
+
+  /* Semantic Surface & Text Tokens */
+  --bg-canvas: var(--bc-white);
+  --bg-soft: var(--bc-soft);
+  --bg-dark: var(--bc-navy);
+  --bg-dark-elevated: #0d254d;
+
+  --text-primary: var(--bc-ink);
+  --text-secondary: #3b4b66;
+  --text-muted: #5b6b82;
+  --text-on-dark: #f8fbff;
+  --text-on-dark-muted: #b8cae2;
+
+  --border-subtle: var(--bc-line);
+  --border-dark: rgba(255, 255, 255, 0.12);
+
+  /* Typography (Geist — Official font for both KEEN & Brightcall.ai) */
+  --font-sans: 'Geist', 'Segoe UI', system-ui, -apple-system, BlinkMacSystemFont, Roboto, Arial, sans-serif;
+  --font-mono: 'Geist Mono', 'Cascadia Code', Consolas, ui-monospace, SFMono-Regular, monospace;
+
+  /* Layout & Spacing */
+  --container-max: 1240px;
+  --header-height: 68px;
+  --section-py: 96px;
+  --section-py-mobile: 64px;
+
+  /* Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 9999px;
+
+  /* Shadows — Restrained, high-clarity SaaS elevation */
+  --shadow-xs: 0 1px 2px rgba(16, 27, 48, 0.04);
+  --shadow-sm: 0 4px 16px rgba(16, 27, 48, 0.05);
+  --shadow-md: 0 12px 32px rgba(16, 27, 48, 0.08);
+  --shadow-lg: 0 24px 56px rgba(7, 27, 61, 0.14);
+  --shadow-blue: 0 10px 26px rgba(0, 116, 255, 0.24);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-fast: 180ms var(--ease-out);
+  --transition-base: 280ms var(--ease-out);
+  --transition-slow: 560ms var(--ease-out);
+}

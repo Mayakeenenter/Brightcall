@@ -1,0 +1,32 @@
+# Bluehost / Apache SPA Routing & Performance Configuration
+# Place inside public_html/brightcall-ai/ when deploying as a standalone subfolder
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /brightcall-ai/
+
+  # Redirect HTTP to HTTPS (uncomment if not already enforced by Bluehost)
+  # RewriteCond %{HTTPS} off
+  # RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # Serve existing files and directories directly
+  RewriteRule ^index\.html$ - [L]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule . /brightcall-ai/index.html [L]
+</IfModule>
+
+# Browser Caching for Static Assets
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+</IfModule>
+
+# Gzip Compression
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/plain text/css application/javascript image/svg+xml application/json
+</IfModule>

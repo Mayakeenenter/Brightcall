@@ -1,0 +1,547 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Brightcall.ai Solutions &amp; AI Voice Automation | KEEN Enterprises (Preview)</title>
+    <meta
+      name="description"
+      content="Discover Brightcall.ai with KEEN Enterprises. Explore AI voice agents, automated calling, Speed To Lead, CRM integrations, and intelligent business communication solutions."
+    />
+    <link rel="icon" type="image/svg+xml" href="./public/assets/brightcall-symbol-blue.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700;800&family=Geist+Mono:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles/tokens.css" />
+    <link rel="stylesheet" href="./src/styles/global.css" />
+    <link rel="stylesheet" href="./src/styles/sections.css" />
+  </head>
+  <body>
+    <main id="top">
+      <!-- Section 1: Hero -->
+      <section class="hero" aria-labelledby="hero-heading">
+        <div class="hero__grid-bg" aria-hidden="true"></div>
+        <div class="container hero__layout">
+          <div class="hero__content">
+            <div class="eyebrow">
+              <span class="eyebrow-dot" aria-hidden="true"></span>
+              Official Partnership • KEEN Enterprises × Brightcall.ai
+            </div>
+            <h1 id="hero-heading" class="hero__title">
+              Transform Every Customer Interaction Into an <span class="hero__title-accent">Opportunity.</span>
+            </h1>
+            <p class="hero__description">
+              KEEN Enterprises partners with Brightcall.ai to help businesses automate customer conversations, accelerate lead response, and improve sales productivity through AI-powered voice communication.
+            </p>
+            <div class="hero__cta-group">
+              <button type="button" class="btn btn--primary btn--lg" data-open-consult="">
+                Book a Free Consultation
+                <svg width="17" height="17" viewBox="0 0 24 24" class="icon-arrow" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+              <a href="#products" class="btn btn--secondary btn--lg">Explore Brightcall Solutions</a>
+            </div>
+            <div class="partner-lockup">
+              <span class="partner-lockup__label">Implementation &amp; Integration Partner</span>
+              <div class="partner-lockup__logos">
+                <img src="./public/assets/keen-logo.png" alt="KEEN Enterprises" class="partner-lockup__keen" width="112" height="28" />
+                <span class="partner-lockup__divider" aria-hidden="true"></span>
+                <img src="./public/assets/brightcall-logo-blue.svg" alt="Brightcall.ai" class="partner-lockup__brightcall" width="118" height="26" />
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <div class="floating-chip floating-chip--top">
+              <span class="floating-chip__icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              </span>
+              <div>
+                <div class="floating-chip__title">Speed To Lead Trigger</div>
+                <div class="floating-chip__sub">New web inquiry → Call initiated</div>
+              </div>
+            </div>
+
+            <div class="console-frame">
+              <div class="console-topbar">
+                <div class="console-topbar__left">
+                  <div class="console-dots" aria-hidden="true"><span></span><span></span><span></span></div>
+                  <img src="./public/assets/brightcall-logo-provided.png" alt="Brightcall.ai" class="console-logo-provided" width="98" height="20" />
+                </div>
+                <span class="console-status-pill"><span class="pulse-dot"></span>AI Voice Active</span>
+              </div>
+              <div class="console-body">
+                <div class="active-call-card">
+                  <div class="active-call-card__header">
+                    <div class="caller-identity">
+                      <div class="caller-avatar">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                      </div>
+                      <div>
+                        <div class="caller-title">Inbound Lead Qualification</div>
+                        <div class="caller-subtitle">AI Voice Agent • Inquiry Routing</div>
+                      </div>
+                    </div>
+                    <span class="call-tag">WORKFLOW ACTIVE</span>
+                  </div>
+                  <div class="waveform" id="heroWaveform" aria-hidden="true"></div>
+                  <div class="transcript-snippet">
+                    “Thank you for contacting us. I can confirm your requirements and coordinate a consultation slot with our specialist team right away.”
+                  </div>
+                </div>
+                <div class="console-split">
+                  <div class="console-mini-card">
+                    <div class="console-mini-card__label">Smart Dialer Queue</div>
+                    <div class="console-mini-card__value">Outbound Follow-Up</div>
+                    <div class="console-mini-card__meta">Prioritized calling queue with outcome tracking</div>
+                  </div>
+                  <div class="console-mini-card">
+                    <div class="console-mini-card__label">CRM &amp; API Bridge</div>
+                    <div class="console-mini-card__value">KEEN Workflow Sync</div>
+                    <div class="console-mini-card__meta">Structured lead handoff &amp; activity logging</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="floating-chip floating-chip--bottom">
+              <span class="floating-chip__icon">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+              </span>
+              <div>
+                <div class="floating-chip__title">CRM Connected Workflow</div>
+                <div class="floating-chip__sub">Lead capture → Voice call → Follow-up</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 2: Partnership Introduction -->
+      <section id="partnership" class="section section--soft">
+        <div class="container partnership-grid reveal is-visible">
+          <div class="partnership-copy">
+            <div class="eyebrow"><span class="eyebrow-dot"></span>Strategic Partnership</div>
+            <h2 class="section-title">Bringing Intelligent Communication to Modern Businesses</h2>
+            <p>Modern sales and customer service teams rely on two critical pillars: structured customer data inside their CRM and timely, reliable voice communication. When those systems operate in silos, inquiries wait too long and follow-ups lose context.</p>
+            <p>Through our partnership with <strong>Brightcall.ai</strong>, KEEN Enterprises combines its CRM implementation, Bitrix24 expertise, business process automation, and custom integration capabilities with Brightcall.ai’s AI-powered voice communication platform.</p>
+            <ul class="partnership-highlights">
+              <li><span class="check-badge">✓</span><span>Connect customer inquiries directly to automated calling workflows without manual dialing bottlenecks.</span></li>
+              <li><span class="check-badge">✓</span><span>Align sales teams, CRM pipelines, and AI voice interactions inside one coherent business process.</span></li>
+              <li><span class="check-badge">✓</span><span>Deploy with local implementation guidance, technical architecture support, and ongoing consultation from KEEN Enterprises.</span></li>
+            </ul>
+          </div>
+          <div class="architecture-card">
+            <div class="architecture-card__brandbar">
+              <img src="./public/assets/keen-logo.png" alt="KEEN Enterprises" style="height:26px;width:auto;border-radius:4px" />
+              <span style="font-size:12px;font-weight:700;color:#5b6b82;letter-spacing:0.06em;text-transform:uppercase">Connected Stack</span>
+              <img src="./public/assets/brightcall-logo-blue.svg" alt="Brightcall.ai" style="height:24px;width:auto" />
+            </div>
+            <div class="architecture-layer">
+              <div class="architecture-layer__icon">01</div>
+              <div>
+                <h3 class="architecture-layer__title">Customer Data &amp; CRM Pipelines</h3>
+                <p class="architecture-layer__desc">Lead capture forms, Bitrix24 and enterprise CRM records, sales stages, and team ownership designed by KEEN Enterprises.</p>
+              </div>
+            </div>
+            <div class="architecture-connector">↓</div>
+            <div class="architecture-layer">
+              <div class="architecture-layer__icon">02</div>
+              <div>
+                <h3 class="architecture-layer__title">Integration &amp; Automation Layer</h3>
+                <p class="architecture-layer__desc">Configured platform connectors, webhooks, and REST API triggers passing lead context securely between systems.</p>
+              </div>
+            </div>
+            <div class="architecture-connector">↓</div>
+            <div class="architecture-layer architecture-layer--accent">
+              <div class="architecture-layer__icon">03</div>
+              <div>
+                <h3 class="architecture-layer__title">Brightcall.ai Voice Communication</h3>
+                <p class="architecture-layer__desc">AI Voice Agents, Speed To Lead triggers, and Smart Dialer workflows engaging customers and feeding outcomes back into operations.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Brightcall.ai Products -->
+      <section id="products" class="section section--white">
+        <div class="container">
+          <div class="section-header section-header--center">
+            <div class="eyebrow"><span class="eyebrow-dot"></span>Brightcall.ai Platform</div>
+            <h2 class="section-title">Core Voice Automation Products</h2>
+            <p class="section-subtitle">Three purpose-built communication capabilities designed to help your team respond faster, automate repetitive calls, and manage outbound activity with precision.</p>
+          </div>
+          <div class="products-grid" id="productsGrid"></div>
+        </div>
+      </section>
+
+      <!-- Section 4: How It Works -->
+      <section id="how-it-works" class="section section--soft">
+        <div class="container">
+          <div class="section-header section-header--center">
+            <div class="eyebrow"><span class="eyebrow-dot"></span>End-to-End Flow</div>
+            <h2 class="section-title">How Brightcall.ai Fits Into Your Lead Workflow</h2>
+            <p class="section-subtitle">From initial customer inquiry to structured CRM follow-up, each stage connects cleanly to eliminate response delays and keep sales teams focused.</p>
+          </div>
+          <div class="workflow-track">
+            <div class="workflow-line" aria-hidden="true"><div class="workflow-line__pulse"></div></div>
+            <div class="workflow-step"><div class="workflow-step__top"><div class="workflow-step__icon">01</div><span class="workflow-step__num">STEP 01</span></div><h3 class="workflow-step__title">Lead Generation</h3><p class="workflow-step__desc">A customer submits an inquiry through a website form, landing page, or digital marketing channel.</p></div>
+            <div class="workflow-step"><div class="workflow-step__top"><div class="workflow-step__icon">02</div><span class="workflow-step__num">STEP 02</span></div><h3 class="workflow-step__title">Automated Trigger</h3><p class="workflow-step__desc">The lead information is passed to Brightcall.ai through a configured integration or REST API request.</p></div>
+            <div class="workflow-step"><div class="workflow-step__top"><div class="workflow-step__icon">03</div><span class="workflow-step__num">STEP 03</span></div><h3 class="workflow-step__title">Intelligent Calling</h3><p class="workflow-step__desc">Brightcall.ai initiates the configured calling workflow—engaging via AI Voice Agents, Speed To Lead, or Smart Dialer.</p></div>
+            <div class="workflow-step"><div class="workflow-step__top"><div class="workflow-step__icon">04</div><span class="workflow-step__num">STEP 04</span></div><h3 class="workflow-step__title">CRM &amp; Follow-up</h3><p class="workflow-step__desc">Customer interactions and relevant call outcomes are managed within your connected CRM and business workflow.</p></div>
+          </div>
+
+          <div class="api-reference-box">
+            <div>
+              <div class="api-reference-box__eyebrow">Technical Architecture Reference</div>
+              <h3 class="api-reference-box__title">Trigger Automated Calls Directly From Your Systems</h3>
+              <p class="api-reference-box__text">In addition to supported platform integrations, Brightcall.ai provides a REST API endpoint that enables websites, portals, and backend CRM workflows to initiate calling workflows programmatically. KEEN Enterprises handles secure server-side architecture and credential management during implementation.</p>
+            </div>
+            <div class="code-panel">
+              <div><span class="code-panel__method">POST</span> https://app.brightcall.ai/rest/v1/ext/add_call_api/</div>
+              <div>Content-Type: application/json</div><br />
+              <div>{</div>
+              <div>  <span class="code-panel__key">"widget_key"</span>: <span class="code-panel__val">"%WIDGET_KEY%"</span>,</div>
+              <div>  <span class="code-panel__key">"api_key"</span>: <span class="code-panel__val">"%WIDGET_API_KEY%"</span>,</div>
+              <div>  <span class="code-panel__key">"lc_number"</span>: <span class="code-panel__val">"%LEAD_PHONE%"</span></div>
+              <div>}</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Business Use Cases -->
+      <section id="use-cases" class="section section--white">
+        <div class="container">
+          <div class="section-header">
+            <div class="eyebrow"><span class="eyebrow-dot"></span>Business Use Cases</div>
+            <h2 class="section-title">Practical Voice Automation Across Key Industries</h2>
+            <p class="section-subtitle">Explore how organizations across real estate, sales, support, financial services, and education apply Brightcall.ai workflows to respond faster and streamline customer conversations.</p>
+          </div>
+          <div class="usecases-tabs" id="useCaseTabs" role="tablist"></div>
+          <div class="usecase-stage" id="useCaseStage"></div>
+        </div>
+      </section>
+
+      <!-- Section 6: KEEN Integration & Implementation Services -->
+      <section id="implementation" class="section section--soft">
+        <div class="container">
+          <div class="section-header">
+            <div class="eyebrow"><span class="eyebrow-dot"></span>KEEN Implementation Services</div>
+            <h2 class="section-title">Integration &amp; Implementation Built Around Your Digital Infrastructure</h2>
+            <p class="section-subtitle">Adopting AI voice automation delivers the greatest operational impact when it connects cleanly to your CRM, lead channels, and sales workflows. KEEN Enterprises guides the architecture, configuration, and integration from start to finish.</p>
+          </div>
+          <div class="services-grid">
+            <article class="service-card"><h3 class="service-card__title">CRM Integration Consulting</h3><p class="service-card__desc">Architecture planning to align Brightcall.ai voice workflows with your existing CRM pipelines, fields, lead ownership rules, and reporting structure.</p></article>
+            <article class="service-card"><h3 class="service-card__title">API-Based Integration</h3><p class="service-card__desc">Custom server-side and webhook integrations utilizing Brightcall.ai REST API endpoints to trigger automated calls from your forms, portals, or CRM.</p></article>
+            <article class="service-card"><h3 class="service-card__title">Business Workflow Automation</h3><p class="service-card__desc">End-to-end automation design connecting lead capture, automated voice outreach, task assignments, notifications, and follow-up stages.</p></article>
+            <article class="service-card"><h3 class="service-card__title">Lead Management Optimization</h3><p class="service-card__desc">Structured lead routing, qualification criteria, deduplication governance, and stage progression so sales teams focus on high-priority prospects.</p></article>
+            <article class="service-card"><h3 class="service-card__title">Calling Workflow Configuration</h3><p class="service-card__desc">Hands-on configuration of AI Voice Agent flows, Speed To Lead triggers, Smart Dialer queues, call schedules, and disposition rules.</p></article>
+            <article class="service-card"><h3 class="service-card__title">Technical Implementation &amp; Support</h3><p class="service-card__desc">Dedicated onboarding, testing, team enablement, and ongoing technical consultation backed by KEEN Enterprises engineers.</p></article>
+          </div>
+          <div class="ecosystem-panel">
+            <div>
+              <h3 class="ecosystem-panel__title">Bitrix24 Gold Partner &amp; Multi-CRM Integration Expertise</h3>
+              <p class="ecosystem-panel__desc">KEEN Enterprises brings deep experience implementing <strong>Bitrix24</strong>, enterprise CRMs, and automated business processes. We help organizations connect Brightcall.ai with supported CRM and automation platforms—or architect custom API-based integrations tailored to your Bitrix24 pipelines and internal portals.</p>
+              <p class="ecosystem-panel__note">Integration scope is scoped and verified during technical discovery. For systems requiring custom triggers or field synchronization, KEEN builds and tests API-based and webhook workflows tailored to your environment rather than relying on unverified turnkey assumptions.</p>
+            </div>
+            <div class="integration-tags-wrap">
+              <div>
+                <div class="integration-group__label">Brightcall.ai Integration Ecosystem</div>
+                <div class="integration-pills">
+                  <span class="integration-pill">HubSpot</span><span class="integration-pill">Salesforce</span><span class="integration-pill">Pipedrive</span><span class="integration-pill">Zoho</span><span class="integration-pill">Zapier</span><span class="integration-pill">Make</span><span class="integration-pill">n8n</span>
+                </div>
+              </div>
+              <div>
+                <div class="integration-group__label">KEEN Enterprises Implementation Focus</div>
+                <div class="integration-pills">
+                  <span class="integration-pill integration-pill--highlight">Bitrix24 CRM (Custom &amp; API Workflows)</span>
+                  <span class="integration-pill integration-pill--highlight">Custom Web Portals &amp; Forms</span>
+                  <span class="integration-pill integration-pill--highlight">REST API &amp; Webhook Bridges</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 7: Why Choose KEEN Enterprises -->
+      <section id="why-keen" class="section section--white">
+        <div class="container">
+          <div class="section-header section-header--center">
+            <div class="eyebrow"><span class="eyebrow-dot"></span>Why KEEN Enterprises</div>
+            <h2 class="section-title">Your Technology &amp; Implementation Partner</h2>
+            <p class="section-subtitle">Choosing the right communication platform is only half the journey. KEEN Enterprises ensures Brightcall.ai is configured, integrated, and supported to match how your business actually operates.</p>
+          </div>
+          <div class="why-grid">
+            <article class="why-card"><h3 class="why-card__title">CRM &amp; Business Automation Expertise</h3><p class="why-card__desc">As an official Bitrix24 Gold Partner and business automation consultancy, KEEN Enterprises understands how voice communication must connect cleanly with CRM pipelines and daily team workflows.</p></article>
+            <article class="why-card"><h3 class="why-card__title">Custom Integration Capabilities</h3><p class="why-card__desc">Whether connecting supported platforms or engineering tailored API-based integrations between Brightcall.ai and Bitrix24 or internal systems, our technical team builds reliable, maintainable bridges.</p></article>
+            <article class="why-card"><h3 class="why-card__title">Business-Focused Implementation</h3><p class="why-card__desc">We configure calling workflows around your real sales process, lead qualification standards, and customer service goals—not generic templates.</p></article>
+            <article class="why-card why-card--wide"><h3 class="why-card__title">Technical Consultation &amp; Support</h3><p class="why-card__desc">From initial discovery and workflow design to testing and post-launch guidance, KEEN provides structured consultation and responsive technical support.</p></article>
+            <article class="why-card why-card--wide"><h3 class="why-card__title">Experience Serving the UAE &amp; Middle East</h3><p class="why-card__desc">Headquartered in Downtown Dubai with an additional office in Istanbul, KEEN Enterprises supports organizations across the UAE, GCC, and wider Middle East in both English and Arabic business environments.</p></article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 8: Final CTA -->
+      <section id="contact-cta" class="final-cta-section">
+        <div class="container">
+          <div class="final-cta-card">
+            <div class="final-cta-card__pattern" aria-hidden="true"></div>
+            <div class="final-cta-card__inner">
+              <div class="final-cta-logos">
+                <img src="./public/assets/keen-logo.png" alt="KEEN Enterprises" style="border-radius:4px" />
+                <span class="final-cta-logos__sep"></span>
+                <img src="./public/assets/brightcall-logo-white.svg" alt="Brightcall.ai" />
+              </div>
+              <h2 class="final-cta__title">Ready to Make Every Call Count?</h2>
+              <p class="final-cta__desc">Discover how Brightcall.ai and KEEN Enterprises can help your business connect faster, automate communication, and create better customer experiences.</p>
+              <div class="final-cta__actions">
+                <a href="https://keenenter.com/contact" target="_blank" rel="noopener noreferrer" class="btn btn--white btn--lg">Talk to Our Experts →</a>
+                <button type="button" class="btn btn--outline-dark btn--lg" data-open-consult="">Request a Demo Here</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Dynamic Modal Container -->
+    <div id="modalRoot"></div>
+
+    <script>
+      (function () {
+        // Waveform bars
+        const heights = [34, 62, 48, 86, 60, 78, 42, 94, 58, 74, 40, 88, 68, 52, 82, 44, 72, 92, 56, 76, 38, 84, 64, 46, 70, 50, 66, 36];
+        const wf = document.getElementById('heroWaveform');
+        heights.forEach((h, i) => {
+          const bar = document.createElement('span');
+          bar.className = 'waveform__bar';
+          bar.style.height = h + '%';
+          bar.style.animationDelay = i * 90 + 'ms';
+          wf.appendChild(bar);
+        });
+
+        // Products Data & Rendering
+        const products = [
+          {
+            id: 'ai-voice-agents',
+            kicker: 'Conversational Voice AI',
+            name: 'AI Voice Agents',
+            summary: 'Automate inbound and outbound voice conversations with intelligent AI agents that engage callers naturally and route high-intent opportunities.',
+            capabilities: ['Answer incoming calls', 'Qualify leads through structured questions', 'Handle routine customer inquiries', 'Support appointment booking workflows'],
+            uiTitle: 'AI Voice Agent Flow',
+            uiBadge: 'Inbound & Outbound',
+            rows: [['Incoming inquiry answered', 'ACTIVE', true], ['Lead qualification questions', 'VERIFIED', false], ['Consultation slot requested', 'BOOKED', false]],
+            overview: 'Brightcall.ai Voice Agents allow businesses to manage recurring customer conversations without adding manual call backlog. KEEN Enterprises configures call scripts, qualification criteria, and handoff rules aligned with your CRM stages.'
+          },
+          {
+            id: 'speed-to-lead',
+            kicker: 'Automated Lead Response',
+            name: 'Speed To Lead',
+            summary: 'Trigger outbound calls as soon as a prospect submits an inquiry so your business connects while customer interest is active.',
+            capabilities: ['Automatically call new leads', 'Reduce response delays after form submissions', 'Connect leads with available sales representatives', 'Support faster, structured lead follow-up'],
+            uiTitle: 'Speed To Lead Trigger',
+            uiBadge: 'Auto-Call',
+            rows: [['Website form submitted', 'EVENT', false], ['Automated call triggered', 'DIALING', true], ['Connected to available advisor', 'ROUTED', false]],
+            overview: 'Speed To Lead bridges the gap between marketing capture and live sales conversation. When a form or campaign generates a new inquiry, Brightcall.ai initiates the configured calling workflow automatically.'
+          },
+          {
+            id: 'smart-dialer',
+            kicker: 'Outbound Productivity',
+            name: 'Smart Dialer',
+            summary: 'Streamline outbound calling campaigns with organized call queues, automated dialing sequences, and clear activity visibility.',
+            capabilities: ['Automate outbound calling workflows', 'Organize and prioritize calling queues', 'Improve sales team calling productivity', 'Track call activity and outcomes'],
+            uiTitle: 'Smart Dialer Queue',
+            uiBadge: 'Outbound',
+            rows: [['Priority Callback List', 'IN QUEUE', true], ['Follow-Up Campaign Sequence', 'ORGANIZED', false], ['Call Disposition & Notes', 'TRACKED', false]],
+            overview: 'Brightcall.ai Smart Dialer eliminates repetitive manual dialing and gives sales teams a structured queue for outbound outreach, follow-up campaigns, and outcome tracking.'
+          }
+        ];
+
+        const productsGrid = document.getElementById('productsGrid');
+        products.forEach((p) => {
+          const card = document.createElement('article');
+          card.className = 'product-card';
+          card.innerHTML = `
+            <div class="product-card__visual">
+              <div class="mini-ui">
+                <div class="mini-ui__head"><span>${p.uiTitle}</span><span class="mini-ui__badge">${p.uiBadge}</span></div>
+                <div class="mini-ui__rows">
+                  ${p.rows.map(([l, t, active]) => `<div class="mini-ui__row ${active ? 'mini-ui__row--active' : ''}"><span>${l}</span><span class="mini-ui__tag">${t}</span></div>`).join('')}
+                </div>
+              </div>
+            </div>
+            <div class="product-card__body">
+              <span class="product-card__kicker">${p.kicker}</span>
+              <h3 class="product-card__title">${p.name}</h3>
+              <p class="product-card__desc">${p.summary}</p>
+              <ul class="product-card__list">${p.capabilities.map((c) => `<li><span>✓</span><span>${c}</span></li>`).join('')}</ul>
+              <button type="button" class="product-card__action" data-product="${p.id}">Learn More →</button>
+            </div>
+          `;
+          productsGrid.appendChild(card);
+        });
+
+        // Industry Use Cases
+        const useCases = [
+          {
+            id: 'real-estate', label: 'Real Estate', headline: 'Engage Property Inquiries and Arrange Viewings Faster',
+            summary: 'Real estate brokerages and developers receive time-sensitive inquiries across portals and landing pages. Brightcall.ai helps teams respond promptly, confirm buyer criteria, and coordinate viewing appointments.',
+            bullets: ['Contact new property inquiries automatically after submission', 'Qualify buyer or tenant preferences such as budget, location, and timeline', 'Coordinate property viewings and route qualified leads to property advisors'],
+            title: 'Property Inquiry Workflow', channel: 'Speed To Lead + AI Voice',
+            steps: [['01', 'New Listing Inquiry Captured', 'Buyer submits interest for Downtown Dubai 2BR residence.'], ['02', 'Automated Qualification Call', 'AI Voice Agent confirms purchase budget, financing readiness, and preferred viewing window.'], ['03', 'Advisor Handoff & Viewing Slot', 'Qualified buyer details and requested viewing time routed into the CRM pipeline.']]
+          },
+          {
+            id: 'sales-teams', label: 'Sales Teams', headline: 'Accelerate Lead Follow-Up Across B2B and B2C Pipelines',
+            summary: 'Sales organizations lose momentum when new leads sit untouched in spreadsheets or inboxes. Automated calling workflows keep outreach structured and responsive.',
+            bullets: ['Respond promptly to inbound demo and quote requests', 'Automate structured outbound follow-up queues with Smart Dialer', 'Keep call activity, outcomes, and next steps aligned with your CRM'],
+            title: 'Outbound & Inbound Sales Desk', channel: 'Smart Dialer + Speed To Lead',
+            steps: [['01', 'Lead Routed from Campaign', 'Inbound consultation form triggers Brightcall.ai calling workflow via API.'], ['02', 'Live Representative Connection', 'Available account executive is connected with lead context ready on screen.'], ['03', 'Outcome Logged for Follow-Up', 'Call disposition updates deal stage and schedules follow-up task.']]
+          },
+          {
+            id: 'customer-support', label: 'Customer Support', headline: 'Handle Incoming Inquiries and Route Callers Efficiently',
+            summary: 'Support desks manage recurring status requests alongside urgent escalations. AI Voice Agents help answer common questions and direct complex inquiries to the right specialists.',
+            bullets: ['Answer incoming customer calls without long hold queues', 'Address frequently asked service and account inquiries consistently', 'Route specialized issues to the appropriate support department'],
+            title: 'Inbound Support Triage', channel: 'AI Voice Agent Routing',
+            steps: [['01', 'Incoming Customer Call Answered', 'AI Voice Agent greets caller and identifies inquiry category.'], ['02', 'Automated Inquiry Resolution', 'Provides standard service details or captures ticket reference number.'], ['03', 'Smart Department Escalation', 'Transfers technical or account-specific requests with summary notes.']]
+          },
+          {
+            id: 'financial-services', label: 'Financial Services', headline: 'Organize Customer Callbacks and Consultation Requests',
+            summary: 'Financial advisors, insurance brokers, and banking service teams rely on timely, well-documented client communication. Structured calling workflows keep callback schedules organized.',
+            bullets: ['Coordinate requested client callbacks in an organized calling queue', 'Capture initial inquiry details prior to advisor conversations', 'Maintain structured call tracking within connected CRM workflows'],
+            title: 'Client Callback Coordination', channel: 'Structured Callback Queue',
+            steps: [['01', 'Callback Request Logged', 'Client requests corporate advisory callback through website portal.'], ['02', 'Scheduled Outbound Call', 'Brightcall.ai initiates callback during the client’s selected business window.'], ['03', 'Advisor Record Synchronized', 'Call outcome and consultation follow-up action recorded in CRM.']]
+          },
+          {
+            id: 'education', label: 'Education', headline: 'Follow Up With Prospective Students and Course Inquiries',
+            summary: 'Universities, training academies, and certification institutes field high inquiry volumes during enrollment cycles. Automated voice workflows help admissions teams stay responsive.',
+            bullets: ['Follow up promptly with prospective students after program inquiries', 'Answer common questions about course formats, intakes, and admissions steps', 'Schedule advisor consultations for qualified applicants'],
+            title: 'Admissions Inquiry Follow-Up', channel: 'AI Voice + Smart Dialer',
+            steps: [['01', 'Course Inquiry Received', 'Prospective student requests details for Executive Management program.'], ['02', 'Admissions Pre-Qualification', 'AI Voice Agent confirms program interest, intake preference, and contact timing.'], ['03', 'Counselor Session Scheduled', 'Admissions counselor receives qualified lead profile for enrollment call.']]
+          }
+        ];
+
+        const tabsEl = document.getElementById('useCaseTabs');
+        const stageEl = document.getElementById('useCaseStage');
+
+        function renderUseCase(id) {
+          const item = useCases.find((u) => u.id === id) || useCases[0];
+          tabsEl.innerHTML = useCases.map((u) =>
+            `<button type="button" role="tab" aria-selected="${u.id === item.id}" class="usecase-tab ${u.id === item.id ? 'usecase-tab--active' : ''}" data-uc="${u.id}">${u.label}</button>`
+          ).join('');
+          stageEl.innerHTML = `
+            <div>
+              <div class="usecase-stage__industry">${item.label}</div>
+              <h3 class="usecase-stage__title">${item.headline}</h3>
+              <p class="usecase-stage__summary">${item.summary}</p>
+              <ul class="usecase-stage__bullets">${item.bullets.map((b) => `<li><span class="check-badge">✓</span><span>${b}</span></li>`).join('')}</ul>
+              <button type="button" class="btn btn--secondary" data-open-consult="${item.label}">Discuss a ${item.label} Workflow →</button>
+            </div>
+            <div class="usecase-mockup">
+              <div class="usecase-mockup__header"><span class="usecase-mockup__title">${item.title}</span><span class="usecase-mockup__channel">${item.channel}</span></div>
+              <div class="usecase-timeline">${item.steps.map(([c, l, d]) => `<div class="usecase-timeline__item"><span class="usecase-timeline__step">${c}</span><div><div class="usecase-timeline__label">${l}</div><div class="usecase-timeline__detail">${d}</div></div></div>`).join('')}</div>
+            </div>
+          `;
+        }
+        renderUseCase(useCases[0].id);
+
+        // Modals
+        const modalRoot = document.getElementById('modalRoot');
+        function closeModal() { modalRoot.innerHTML = ''; }
+        function openProductModal(id) {
+          const p = products.find((item) => item.id === id);
+          if (!p) return;
+          modalRoot.innerHTML = `
+            <div class="modal-backdrop" id="modalBackdrop">
+              <div class="modal-card">
+                <div class="modal-header">
+                  <div><div class="product-card__kicker">${p.kicker}</div><h3 class="modal-title">${p.name}</h3><p class="modal-subtitle">${p.overview}</p></div>
+                  <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close">✕</button>
+                </div>
+                <ul class="modal-list">${p.capabilities.map((c) => `<li><span class="check-badge">✓</span><span>${c}</span></li>`).join('')}</ul>
+                <div class="modal-actions">
+                  <button type="button" class="btn btn--secondary btn--sm" id="closeModalBtn2">Close</button>
+                  <button type="button" class="btn btn--primary btn--sm" data-open-consult="${p.name}">Request a ${p.name} Demo →</button>
+                </div>
+              </div>
+            </div>`;
+        }
+        function openConsultModal(topic) {
+          modalRoot.innerHTML = `
+            <div class="modal-backdrop" id="modalBackdrop">
+              <div class="modal-card">
+                <div class="modal-header">
+                  <div><div class="product-card__kicker">KEEN Enterprises × Brightcall.ai</div><h3 class="modal-title">Book a Free Consultation</h3><p class="modal-subtitle">Connect with KEEN Enterprises in Dubai to discuss Brightcall.ai deployment and CRM integration${topic ? ' (' + topic + ')' : ''}.</p></div>
+                  <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close">✕</button>
+                </div>
+                <div class="form-notice">Submit your inquiry directly on our official KEEN Enterprises contact portal or email our implementation specialists.</div>
+                <div class="modal-actions" style="margin-top:20px">
+                  <a href="mailto:nady@keenenter.com?cc=Hala@keenenter.com&subject=${encodeURIComponent('Brightcall.ai Consultation Request')}" class="btn btn--secondary btn--sm">Email KEEN Team</a>
+                  <a href="https://keenenter.com/contact" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--sm">Open keenenter.com/contact →</a>
+                </div>
+                <div class="direct-contact-strip">
+                  <span>Dubai Office: <a href="tel:+97145460363">+971 4 546 0363</a></span>
+                  <span>Email: <a href="mailto:nady@keenenter.com">nady@keenenter.com</a></span>
+                </div>
+              </div>
+            </div>`;
+        }
+
+        document.addEventListener('click', (e) => {
+          const uc = e.target.closest('[data-uc]');
+          if (uc) { renderUseCase(uc.getAttribute('data-uc')); return; }
+          const prod = e.target.closest('[data-product]');
+          if (prod) { openProductModal(prod.getAttribute('data-product')); return; }
+          const consult = e.target.closest('[data-open-consult]');
+          if (consult) { openConsultModal(consult.getAttribute('data-open-consult')); return; }
+          if (e.target.id === 'modalBackdrop' || e.target.id === 'closeModalBtn' || e.target.id === 'closeModalBtn2') { closeModal(); }
+        });
+        document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeModal(); });
+
+        // Directional Side Slide-In on Scroll
+        const slideTargets = [
+          ...document.querySelectorAll('.partnership-copy, .product-card, .workflow-step, .usecase-stage, .ecosystem-panel'),
+        ];
+        slideTargets.forEach((el, idx) => {
+          el.classList.add('reveal-left');
+          if (el.classList.contains('product-card') || el.classList.contains('workflow-step')) {
+            const siblings = Array.from(el.parentElement.children).filter((n) => n.classList.contains(el.classList[0]));
+            const pos = siblings.indexOf(el);
+            if (pos >= 0) el.classList.add('reveal-delay-' + ((pos % 4) + 1));
+          }
+        });
+        document.querySelectorAll('.architecture-card, .api-reference-box, .final-cta-card').forEach((el) => {
+          el.classList.add('reveal-right');
+        });
+        document.querySelectorAll('.service-card').forEach((el, idx) => {
+          el.classList.add(idx < 3 ? 'reveal-left' : 'reveal-right', 'reveal-delay-' + ((idx % 3) + 1));
+        });
+        document.querySelectorAll('.why-card').forEach((el, idx) => {
+          el.classList.add(idx === 4 ? 'reveal-right' : 'reveal-left', 'reveal-delay-' + ((idx % 3) + 1));
+        });
+
+        const revealNodes = document.querySelectorAll('.reveal-left, .reveal-right');
+        if ('IntersectionObserver' in window) {
+          const io = new IntersectionObserver(
+            (entries) => {
+              entries.forEach((entry) => {
+                if (entry.isIntersecting) {
+                  entry.target.classList.add('is-visible');
+                  io.unobserve(entry.target);
+                }
+              });
+            },
+            { threshold: 0.12, rootMargin: '0px 0px -40px 0px' }
+          );
+          revealNodes.forEach((node) => io.observe(node));
+        } else {
+          revealNodes.forEach((node) => node.classList.add('is-visible'));
+        }
+      })();
+    </script>
+  </body>
+</html>
